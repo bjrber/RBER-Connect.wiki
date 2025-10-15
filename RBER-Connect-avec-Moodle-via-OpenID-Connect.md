@@ -374,10 +374,10 @@ Après authentification réussie, vous devriez être automatiquement ramené sur
 <p>Recherchez l'utilisateur qui vient de se connecter et cliquez sur son nom.</p>
 <p><strong>Vérifiez :</strong></p>
 <ul>
-<li>✅ Nom et prénom corrects</li>
-<li>✅ Email correct</li>
-<li>✅ Méthode d'authentification = "OAuth 2 (RBER Connect)"</li>
-<li>✅ Aucun mot de passe stocké localement</li>
+<li> Nom et prénom corrects</li>
+<li> Email correct</li>
+<li> Méthode d'authentification = "OAuth 2 (RBER Connect)"</li>
+<li> Aucun mot de passe stocké localement</li>
 </ul>
 <h3>6.3 Test du Logout (Déconnexion)</h3>
 <p>La déconnexion doit fermer la session dans Moodle ET dans RBER Connect.</p>
