@@ -51,9 +51,9 @@
 <h2>2. Prérequis</h2>
 <h3>2.1 Côté RBER</h3>
 <p>Avant de commencer, assurez-vous d'avoir :</p>
-<p>✅ Accès à l'interface d'administration de RBER Connect (fourni par l'équipe RBER)<br>
-✅ Nom de votre université (ex: UAC, UNSTIM, UP, UNA)<br>
-✅ Votre realm Keycloak déjà créé (ex: <code>uac</code> pour l'Université d'Abomey-Calavi)</p>
+<p>Accès à l'interface d'administration de RBER Connect (fourni par l'équipe RBER)<br>
+Nom de votre université (ex: UAC, UNSTIM, UP, UNA)<br>
+Votre realm Keycloak déjà créé (ex: <code>uac</code> pour l'Université d'Abomey-Calavi)</p>
 <p>Si vous n'avez pas encore de realm, contactez support@rber.bj pour demander la création.</p>
 <h3>2.2 Côté Moodle</h3>
 <p>Vérifiez que votre installation Moodle respecte ces exigences :</p>
@@ -194,7 +194,7 @@ Web origins:
               ↑
               Copiez cette valeur précieusement
 </code></pre>
-<p>⚠️ <strong>IMPORTANT :</strong></p>
+<p><strong>IMPORTANT :</strong></p>
 <ul>
 <li>Sauvegardez ce secret dans un endroit sûr (gestionnaire de mots de passe)</li>
 <li>Ne le partagez jamais publiquement</li>
@@ -274,7 +274,7 @@ moodle-admin | Administrateur | Site Administrator
 <p><strong>⚠️ Point important sur le username :</strong></p>
 <p>Le champ <code>username</code> dans Moodle doit être unique et permanent. Nous recommandons d'utiliser <code>sub</code> (Subject ID) qui est un UUID permanent généré par Keycloak.</p>
 <p><strong>Alternative :</strong> Vous pouvez utiliser <code>preferred_username</code> si vous êtes certain que les usernames ne changeront jamais dans votre LDAP, mais c'est moins robuste.</p>
-<p><strong>❌ Ne pas utiliser :</strong> <code>email</code> comme username (l'email peut changer).</p>
+<p><strong> Ne pas utiliser :</strong> <code>email</code> comme username (l'email peut changer).</p>
 <p>Cliquez sur <strong>"Enregistrer les modifications"</strong>.</p>
 <h3>5.4 Configuration des Paramètres OAuth 2</h3>
 <p>Maintenant, configurons le comportement global de l'authentification OAuth 2 dans Moodle.</p>
@@ -366,8 +366,8 @@ Vous devriez être automatiquement redirigé vers la page de connexion RBER Conn
 Utilisez un compte de test universitaire. Si c'est la première fois que ce compte se connecte et que le mot de passe est temporaire, RBER Connect demandera de le changer.</p>
 <p><strong>Étape 6 :</strong> Retour automatique sur Moodle<br>
 Après authentification réussie, vous devriez être automatiquement ramené sur Moodle et votre session doit être ouverte.</p>
-<p><strong>✅ Si tout fonctionne :</strong> Félicitations, l'intégration de base est opérationnelle !</p>
-<p><strong>❌ Si vous rencontrez une erreur :</strong> Consultez la section 7 "Résolution des problèmes".</p>
+<p><strong>Si tout fonctionne :</strong> Félicitations, l'intégration de base est opérationnelle !</p>
+<p><strong>Si vous rencontrez une erreur :</strong> Consultez la section 7 "Résolution des problèmes".</p>
 <h3>6.2 Vérification des Données Utilisateur</h3>
 <p>Une fois connecté, vérifiez que les informations de l'utilisateur ont été correctement synchronisées.</p>
 <p><strong>Navigation :</strong> Administration du site → Utilisateurs → Parcourir la liste des utilisateurs</p>
@@ -390,35 +390,35 @@ Après authentification réussie, vous devriez être automatiquement ramené sur
 <h3>6.4 Test avec Différents Profils</h3>
 <p>Pour une validation complète, testez avec plusieurs types de comptes :</p>
 <ul>
-<li>✅ Un étudiant</li>
-<li>✅ Un enseignant</li>
-<li>✅ Un administrateur</li>
-<li>✅ Un compte nouvellement créé dans LDAP</li>
-<li>✅ Un compte dont les informations ont récemment changé dans LDAP</li>
+<li>*  Un étudiant</li>
+<li>*  Un enseignant</li>
+<li>*  Un administrateur</li>
+<li>*  Un compte nouvellement créé dans LDAP</li>
+<li>*  Un compte dont les informations ont récemment changé dans LDAP</li>
 </ul>
 <h3>6.5 Checklist de Validation</h3>
 <p>Avant de passer en production, assurez-vous que tous ces points sont validés :</p>
 <pre><code class="language-yaml">Configuration:
-  ✅ Client Keycloak créé avec les bonnes URLs
-  ✅ Client Secret sauvegardé de manière sécurisée
-  ✅ Mappers configurés dans Keycloak
-  ✅ Service OAuth 2 créé dans Moodle
-  ✅ Mappage des champs utilisateur configuré
-  ✅ HTTPS actif sur Moodle avec certificat valide
+  * Client Keycloak créé avec les bonnes URLs
+  * Client Secret sauvegardé de manière sécurisée
+  * Mappers configurés dans Keycloak
+  * Service OAuth 2 créé dans Moodle
+  * Mappage des champs utilisateur configuré
+  * HTTPS actif sur Moodle avec certificat valide
 
 Tests fonctionnels:
-  ✅ Connexion réussie avec un compte étudiant
-  ✅ Connexion réussie avec un compte enseignant
-  ✅ Données utilisateur correctement synchronisées
-  ✅ Déconnexion fonctionnelle (SSO logout)
-  ✅ Reconnexion automatique si session RBER active
-  ✅ Pas de possibilité de créer un compte local (si activé)
+  * Connexion réussie avec un compte étudiant
+  * Connexion réussie avec un compte enseignant
+  * Données utilisateur correctement synchronisées
+  * Déconnexion fonctionnelle (SSO logout)
+  * Reconnexion automatique si session RBER active
+  * Pas de possibilité de créer un compte local (si activé)
 
 Sécurité:
-  ✅ Pas de mots de passe stockés dans Moodle
-  ✅ Tokens JWT validés correctement
-  ✅ Redirections uniquement vers URLs autorisées
-  ✅ Logs d'authentification activés
+  * Pas de mots de passe stockés dans Moodle
+  * Tokens JWT validés correctement
+  * Redirections uniquement vers URLs autorisées
+  * Logs d'authentification activés
 
 Documentation:
   * Guide utilisateur préparé
@@ -999,7 +999,7 @@ Client secret: 8xK9mP2qR7tY3nV6wE4bC1dF5gH8jL0m
               Copiez cette valeur précieusement
 ```
 
-⚠️ **IMPORTANT :**
+ **IMPORTANT :**
 - Sauvegardez ce secret dans un endroit sûr (gestionnaire de mots de passe)
 - Ne le partagez jamais publiquement
 - Ne le committez jamais dans Git
