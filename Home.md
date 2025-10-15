@@ -514,19 +514,19 @@ Organizations:       2 ✅ / 15 ⚠️ = 12%
 </ul>
 <p><strong>Avec Multi-Realm :</strong></p>
 <pre><code>✅ UAC gère son LDAP → Realm UAC → Moodle UAC
-   URL: https://moodle.uac.bj
+   URL: https://elearning.uac.bj
    Auth: https://connect.rber.bj/realms/uac
 
 ✅ UNSTIM gère son LDAP → Realm UNSTIM → Moodle UNSTIM
-   URL: https://moodle.unstim.bj
+   URL: https://elearning.unstim.bj
    Auth: https://connect.rber.bj/realms/unstim
 
 ✅ UP gère son LDAP → Realm UP → Moodle UP
-   URL: https://moodle.univ-parakou.bj
+   URL: https://elearning.univ-parakou.bj
    Auth: https://connect.rber.bj/realms/up
 
 ✅ UNA gère son LDAP → Realm UNA → Moodle UNA
-   URL: https://moodle.una.bj
+   URL: https://elearning.una.bj
    Auth: https://connect.rber.bj/realms/una
 
 → Isolation totale, aucune collision, compatibilité maximale
